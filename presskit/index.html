@@ -154,6 +154,8 @@
   .art .checker { background: repeating-conic-gradient(#3a3046 0% 25%, #2f2639 0% 50%) 50% / 20px 20px; padding: 12px; }
   .art figcaption { font-size: 14px; display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
 
+  .trailer { position: relative; aspect-ratio: 16/9; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: #000; }
+  .trailer iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
   .videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
   .video { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
   .video p { margin: 4px 0 0; color: var(--muted); font-size: 15px; }
@@ -249,16 +251,10 @@
 
   <section id="videos">
     <h2>Videos</h2>
-    <div class="videos">
-      <div class="video">
-        <h3><a href="TRAILER_URL">Trailer</a></h3>
-        <p>Official gameplay trailer on YouTube.</p>
-      </div>
-      <div class="video">
-        <h3><a href="CHANNEL_URL">Gameplay clips</a></h3>
-        <p>Short single-take combat clips: escort duty, bomber intercepts, convoy strikes.</p>
-      </div>
+    <div class="trailer">
+      <iframe src="https://www.youtube-nocookie.com/embed/BJSBSkWPZPk" title="Bounty Skies: Merc Squadron trailer" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
     </div>
+    <p class="note"><a href="https://www.youtube.com/watch?v=BJSBSkWPZPk">Watch the trailer on YouTube</a></p>
   </section>
 
   <section id="screenshots">
@@ -319,7 +315,7 @@
   <section id="contact">
     <h2>Contact</h2>
     <div class="about">
-      <p>Press, creators and curators: <a href="mailto:CONTACT_EMAIL">CONTACT_EMAIL</a></p>
+      <p>Press, creators and curators: <a href="mailto:greykestrel.studio@gmail.com">greykestrel.studio@gmail.com</a></p>
       <p>Happy to answer questions, provide extra footage or set up an interview.</p>
     </div>
   </section>
