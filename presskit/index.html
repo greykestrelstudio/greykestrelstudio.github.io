@@ -69,11 +69,13 @@
   .plane.far .body { animation-duration: 4s; }
   .plane img { image-rendering: pixelated; height: auto; display: block; }
   .plane .prop {
-    position: absolute; left: 94.5%; top: 8%; height: 84%; width: 2px;
+    position: absolute; left: 89.6%; top: -4%; height: 108%; width: 2px;
     background: rgba(245,240,235,.9); transform-origin: 50% 50%;
+    transform: rotate(-5deg);
     animation: prop .09s steps(1) infinite;
   }
-  @keyframes prop { 0% { transform: scaleY(1); opacity: .8; } 50% { transform: scaleY(.45); opacity: .5; } }
+  .plane.far .prop { left: 91.8%; width: 1.5px; }
+  @keyframes prop { 0% { transform: rotate(-5deg) scaleY(1); opacity: .9; } 50% { transform: rotate(-5deg) scaleY(.7); opacity: .6; } }
   .plane.near { top: 36px; animation-duration: 30s; animation-delay: -17s; }
   .plane.near img { width: 86px; }
   .plane.far { top: 190px; animation-duration: 50s; animation-delay: -9s; opacity: .75; }
@@ -132,7 +134,9 @@
   .facts dd { margin: 0; font-weight: 500; }
 
   .lead { font-size: 18px; }
-  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+  .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  @media (max-width: 900px) { .features { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 560px) { .features { grid-template-columns: 1fr; } }
   .feature { background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; padding: 14px 16px; }
   .feature p { margin: 0; color: var(--muted); font-size: 15px; }
 
@@ -215,15 +219,15 @@
           <dt>Price</dt><dd>Free to start, full game via a one-time purchase. No ads.</dd>
           <dt>Controls</dt><dd>Touch, full controller support</dd>
           <dt>Online</dt><dd>Not required, fully offline</dd>
-          <dt>Languages</dt><dd>English, German, French, Italian, Spanish, Portuguese, Polish, Turkish</dd>
+          <dt>Languages</dt><dd>10: English, Bulgarian, French, German, Italian, Polish, Portuguese (Brazil), Spanish, Turkish, Ukrainian</dd>
           <dt>Engine</dt><dd>libGDX (Kotlin)</dd>
         </dl>
       </div>
       <div>
         <p class="lead">Bounty Skies: Merc Squadron is a top-down pixel-art air combat game with RPG elements, inspired by 90s Japanese console games.</p>
         <p>You are a mercenary pilot in a fictional world of 1930s–40s-style aircraft. Take contracts to escort bombers, intercept raids, hunt convoys, fly recon and rescue downed crews. Missions are short and intense, and every one is a gamble: push your luck for a bigger payout, or turn back while your plane still holds together.</p>
-        <p>Damage is modelled per part and depends on where the shot lands. A hit can set the engine on fire, puncture the fuel tank, jam your guns or weaken the airframe, and the same rules apply to the enemy. Enemy pilots and ground vehicles make their own decisions: they dodge, scatter, retreat when hurt and sometimes attempt an emergency landing.</p>
-        <p>Between missions you spend your earnings on planes and equipment and recruit wingmen at the Tailwind bar. Each wingman has a callsign and personality, and they talk to you in the middle of a fight.</p>
+        <p>Damage is modelled per part and depends on where the shot lands. A hit can set the engine on fire, puncture the fuel tank, jam your guns or weaken the airframe, and the same rules apply to the enemy. Enemy pilots and ground vehicles make their own decisions: they dodge, scatter, break off when hurt and run for home.</p>
+        <p>You don't fly alone. Recruit a crew of mercenary pilots at the Tailwind bar and pick a wingman for every mission. Each has a callsign and a personality, fights alongside you and calls out targets in the middle of a dogfight. Between missions you spend your earnings on new planes, equipment and camo.</p>
       </div>
     </div>
   </section>
@@ -232,12 +236,13 @@
     <h2>Key features</h2>
     <div class="features">
       <div class="feature"><h3>Per-part damage</h3><p>Engine, fuel tank, guns and airframe take damage depending on the angle of attack. Fires, ricochets and jammed guns change the fight.</p></div>
-      <div class="feature"><h3>Enemies that think</h3><p>Decision-based AI for planes and vehicles: they dodge, scatter to the roadside, retreat when damaged and try to land.</p></div>
+      <div class="feature"><h3>Enemies that think</h3><p>Decision-based AI for planes and vehicles: they dodge, scatter to the roadside, break off when damaged and run for home.</p></div>
       <div class="feature"><h3>Mercenary career</h3><p>Eight campaigns with handcrafted story beats and enemy aces, plus procedurally generated missions and maps.</p></div>
       <div class="feature"><h3>Risk vs reward</h3><p>Limited ammo and real losses: decide when to push for a bigger bounty and when to limp home for repairs.</p></div>
-      <div class="feature"><h3>Wingmen from the bar</h3><p>Recruit pilots with their own callsigns and personalities, and fly with them into combat.</p></div>
+      <div class="feature"><h3>A wingman at your side</h3><p>Recruit a crew of mercenary pilots and take one into every mission. Each has a callsign and personality and talks to you mid-fight.</p></div>
       <div class="feature"><h3>Ground war</h3><p>Convoys, mobile AA, ambient traffic and random clashes on the ground below.</p></div>
       <div class="feature"><h3>Plane classes &amp; traits</h3><p>Fighters, interceptors, gunships and more, each with a unique trait, weapon and equipment slots.</p></div>
+      <div class="feature"><h3>Challenge mode</h3><p>Tougher standalone challenges that reward you with camo skins for your planes.</p></div>
       <div class="feature"><h3>Fair by design</h3><p>Fully offline, no ads, full controller support, plays well on tablets.</p></div>
     </div>
   </section>
