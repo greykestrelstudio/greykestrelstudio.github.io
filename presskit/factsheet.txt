@@ -7,7 +7,7 @@ Release: TBA
 Price: Free to start, full game via a one-time purchase. No ads.
 Controls: Touch, full controller support
 Online: Not required, fully offline
-Languages (10): English, Bulgarian, French, German, Italian, Polish, Portuguese (Brazil), Spanish, Turkish, Ukrainian
+Languages (10): English, Bulgarian, French, German, Italian, Polish, Portuguese, Spanish, Turkish, Ukrainian
 Google Play: https://play.google.com/store/apps/details?id=com.greykestrel.bountyskies
 Press kit: https://greykestrelstudio.github.io/presskit/
 Trailer: https://www.youtube.com/watch?v=BJSBSkWPZPk
