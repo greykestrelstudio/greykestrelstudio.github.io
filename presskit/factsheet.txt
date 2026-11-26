@@ -1,0 +1,40 @@
+BOUNTY SKIES: MERC SQUADRON - PRESS FACT SHEET
+
+Developer: Grey Kestrel (solo developer)
+Platform: Android (phones & tablets)
+Status: Open beta, free on Google Play
+Release: TBA
+Price: Free to start, full game via a one-time purchase. No ads.
+Controls: Touch, full controller support
+Online: Not required, fully offline
+Languages: English, German, French, Italian, Spanish, Portuguese, Polish, Turkish
+Google Play: https://play.google.com/store/apps/details?id=com.greykestrel.bountyskies
+Press kit: https://greykestrelstudio.github.io/presskit/
+Contact: CONTACT_EMAIL
+
+SHORT DESCRIPTION
+A 90s console-style air combat RPG for Android. Take mercenary contracts, recruit wingmen at the bar, and fly 1930s-40s-style planes where every hit damages a specific part.
+
+DESCRIPTION
+Bounty Skies: Merc Squadron is a top-down pixel-art air combat game with RPG elements, inspired by 90s Japanese console games.
+
+You are a mercenary pilot in a fictional world of 1930s-40s-style aircraft. Take contracts to escort bombers, intercept raids, hunt convoys, fly recon and rescue downed crews. Missions are short and intense, and every one is a gamble: push your luck for a bigger payout, or turn back while your plane still holds together.
+
+Damage is modelled per part and depends on where the shot lands. A hit can set the engine on fire, puncture the fuel tank, jam your guns or weaken the airframe, and the same rules apply to the enemy. Enemy pilots and ground vehicles make their own decisions: they dodge, scatter, retreat when hurt and sometimes attempt an emergency landing.
+
+Between missions you spend your earnings on planes and equipment and recruit wingmen at the Tailwind bar. Each wingman has a callsign and personality, and they talk to you in the middle of a fight.
+
+KEY FEATURES
+- Per-part damage depending on the angle of attack: fires, ricochets, jammed guns
+- Decision-based AI for planes and ground vehicles
+- Eight campaigns with handcrafted story beats and enemy aces, plus generated missions and maps
+- Risk vs reward: limited ammo, real losses, retreat or push your luck
+- Wingmen recruited at the bar, each with a callsign and personality
+- Ground war: convoys, mobile AA, ambient traffic, random clashes
+- Plane classes with unique traits, weapon and equipment slots
+- Fully offline, no ads, full controller support, tablet friendly
+
+ABOUT THE DEVELOPER
+Grey Kestrel is the pseudonym of a solo developer who builds Bounty Skies in his free time.
+
+Screenshots, logo and key art may be used freely for coverage of the game.

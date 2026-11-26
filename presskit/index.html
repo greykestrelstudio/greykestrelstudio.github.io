@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bounty Skies: Merc Squadron | Press Kit</title>
+<meta name="description" content="Press kit for Bounty Skies: Merc Squadron, a 90s console-style air combat RPG for Android by solo developer Grey Kestrel.">
+<meta property="og:title" content="Bounty Skies: Merc Squadron | Press Kit">
+<meta property="og:description" content="A 90s console-style air combat RPG for Android. Fact sheet, screenshots, logos and trailer.">
+<meta property="og:image" content="https://greykestrelstudio.github.io/presskit/web/featured.jpg">
+<link rel="icon" href="web/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #1c1724;
+    --panel: #2a2233;
+    --panel-2: #342a40;
+    --line: #463a55;
+    --text: #f3ece3;
+    --muted: #b9adc4;
+    --accent: #ffb43a;
+    --accent-2: #ff7a3d;
+    --sky: #8f7cd6;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 Inter, system-ui, sans-serif;
+  }
+  a { color: var(--accent); }
+  a:hover { color: var(--accent-2); }
+  img { max-width: 100%; display: block; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+
+  header.hero {
+    position: relative; overflow: hidden;
+    background: linear-gradient(180deg, #4a3d9a 0%, #8a5fb0 38%, #d9839a 70%, #f6a66e 100%);
+    padding: 64px 0 56px;
+  }
+  header.hero::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 80px;
+    background: linear-gradient(180deg, rgba(28,23,36,0), var(--bg)); pointer-events: none;
+  }
+  .cloud {
+    position: absolute; pointer-events: none; image-rendering: pixelated; height: auto;
+    animation: bob 18s ease-in-out infinite alternate;
+  }
+  .cloud.a { width: 560px; top: 14px; left: -150px; }
+  .cloud.b { width: 190px; top: 64px; right: 13%; opacity: .85; animation-duration: 24s; }
+  .cloud.c { width: 470px; top: 170px; right: -130px; animation-duration: 21s; animation-direction: alternate-reverse; }
+  .cloud.d { width: 200px; top: 340px; left: 7%; opacity: .85; animation-duration: 27s; }
+  @keyframes bob { from { transform: translateX(-18px); } to { transform: translateX(18px); } }
+  @media (max-width: 700px) {
+    .cloud.a { width: 300px; left: -120px; top: 6px; }
+    .cloud.b { width: 120px; top: 30px; right: -20px; }
+    .cloud.c { width: 260px; top: 420px; right: -170px; }
+    .cloud.d { width: 130px; top: 470px; left: -30px; }
+  }
+  .plane {
+    position: absolute; left: 0; pointer-events: none;
+    animation: fly linear infinite;
+  }
+  .plane .body { position: relative; display: block; animation: wobble 3.2s ease-in-out infinite alternate; }
+  .plane.far .body { animation-duration: 4s; }
+  .plane img { image-rendering: pixelated; height: auto; display: block; }
+  .plane .prop {
+    position: absolute; left: 94.5%; top: 8%; height: 84%; width: 2px;
+    background: rgba(245,240,235,.9); transform-origin: 50% 50%;
+    animation: prop .09s steps(1) infinite;
+  }
+  @keyframes prop { 0% { transform: scaleY(1); opacity: .8; } 50% { transform: scaleY(.45); opacity: .5; } }
+  .plane.near { top: 36px; animation-duration: 30s; animation-delay: -17s; }
+  .plane.near img { width: 86px; }
+  .plane.far { top: 190px; animation-duration: 50s; animation-delay: -9s; opacity: .75; }
+  .plane.far img { width: 58px; }
+  @keyframes fly { from { transform: translateX(-260px); } to { transform: translateX(calc(100vw + 60px)); } }
+  @keyframes wobble { from { transform: translateY(-5px) rotate(-1.5deg); } to { transform: translateY(5px) rotate(1deg); } }
+  @media (max-width: 700px) {
+    .plane.near { top: 24px; } .plane.near img { width: 64px; }
+    .plane.far { top: 172px; } .plane.far img { width: 44px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .cloud, .plane, .plane .body, .plane .prop { animation: none; }
+    .plane.near { transform: translateX(6vw); }
+    .plane.far { transform: translateX(78vw); }
+  }
+  header.hero .wrap { position: relative; z-index: 1; }
+  .hero-logo { width: 100%; max-width: 640px; margin: 0 auto; filter: drop-shadow(0 6px 0 rgba(40,20,60,.35)); }
+  .tagline {
+    text-align: center; font-family: Oswald, sans-serif; font-weight: 600; text-transform: uppercase;
+    font-size: clamp(18px, 3.4vw, 26px); letter-spacing: .08em; margin: 22px auto 0;
+    text-shadow: 0 2px 0 rgba(40,20,60,.45);
+  }
+  .chips { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin: 14px 0 0; padding: 0; list-style: none; }
+  .chips li {
+    font-size: 13px; font-weight: 600; letter-spacing: .04em; padding: 4px 10px; border-radius: 999px;
+    background: rgba(28,23,36,.45); border: 1px solid rgba(255,255,255,.25);
+  }
+  .cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 22px; }
+  .btn {
+    display: inline-block; padding: 11px 18px; border-radius: 6px; text-decoration: none;
+    font-family: Oswald, sans-serif; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; font-size: 15px;
+    background: var(--accent); color: #2a1a05; border: 2px solid #2a1a05; box-shadow: 0 3px 0 #2a1a05;
+  }
+  .btn:hover { color: #2a1a05; background: #ffc663; }
+  .btn.ghost { background: rgba(28,23,36,.55); color: var(--text); border-color: var(--text); box-shadow: none; }
+  .btn.ghost:hover { background: rgba(28,23,36,.8); color: var(--text); }
+
+  nav.toc { border-bottom: 1px solid var(--line); position: sticky; top: 0; background: rgba(28,23,36,.95); z-index: 5; }
+  nav.toc ul { list-style: none; margin: 0; padding: 10px 0; display: flex; gap: 18px; overflow-x: auto; }
+  nav.toc a { color: var(--muted); text-decoration: none; font-family: Oswald, sans-serif; letter-spacing: .05em; text-transform: uppercase; font-size: 14px; white-space: nowrap; }
+  nav.toc a:hover { color: var(--accent); }
+
+  section { padding: 40px 0 8px; }
+  h2 {
+    font-family: Oswald, sans-serif; font-weight: 700; text-transform: uppercase; letter-spacing: .06em;
+    font-size: 26px; margin: 0 0 18px; color: var(--accent);
+  }
+  h3 { font-family: Oswald, sans-serif; font-weight: 600; font-size: 19px; margin: 0 0 6px; letter-spacing: .02em; }
+
+  .grid-2 { display: grid; grid-template-columns: 320px 1fr; gap: 28px; align-items: start; }
+  @media (max-width: 820px) { .grid-2 { grid-template-columns: 1fr; } }
+
+  .facts { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; }
+  .facts dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; }
+  .facts dt { color: var(--muted); font-size: 13px; text-transform: uppercase; letter-spacing: .06em; padding-top: 2px; }
+  .facts dd { margin: 0; font-weight: 500; }
+
+  .lead { font-size: 18px; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+  .feature { background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; padding: 14px 16px; }
+  .feature p { margin: 0; color: var(--muted); font-size: 15px; }
+
+  .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+  .shots a { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; display: block; background: #000; }
+  .shots img { width: 100%; aspect-ratio: 20/9; object-fit: cover; transition: transform .2s; }
+  .shots a:hover img { transform: scale(1.02); }
+  .shots.tablet img { aspect-ratio: 16/10; }
+  .note { color: var(--muted); font-size: 14px; }
+
+  .art { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 12px; align-items: stretch; }
+  @media (max-width: 820px) { .art { grid-template-columns: 1fr 1fr; } .art .wide { grid-column: 1 / -1; } }
+  .art figure { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px; display: flex; flex-direction: column; gap: 8px; }
+  .art figure .img { flex: 1; display: flex; align-items: center; justify-content: center; border-radius: 6px; overflow: hidden; }
+  .art .checker { background: repeating-conic-gradient(#3a3046 0% 25%, #2f2639 0% 50%) 50% / 20px 20px; padding: 12px; }
+  .art figcaption { font-size: 14px; display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+
+  .videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
+  .video { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
+  .video p { margin: 4px 0 0; color: var(--muted); font-size: 15px; }
+
+  .download { background: var(--panel-2); border: 1px solid var(--line); border-radius: 10px; padding: 20px; display: flex; gap: 16px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+  .download p { margin: 0; }
+
+  .about { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; }
+  .about p { margin: 0 0 10px; }
+  .about p:last-child { margin: 0; }
+
+  footer { border-top: 1px solid var(--line); margin-top: 48px; padding: 20px 0 32px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img class="cloud a" src="web/cloud_big_a.png" alt="" aria-hidden="true">
+  <img class="cloud b" src="web/cloud_small_b.png" alt="" aria-hidden="true">
+  <img class="cloud c" src="web/cloud_big_c.png" alt="" aria-hidden="true">
+  <img class="cloud d" src="web/cloud_small_d.png" alt="" aria-hidden="true">
+  <div class="plane far" aria-hidden="true"><span class="body"><img src="web/plane_blue_s.png" alt=""><i class="prop"></i></span></div>
+  <div class="plane near" aria-hidden="true"><span class="body"><img src="web/plane_yellow_s.png" alt=""><i class="prop"></i></span></div>
+  <div class="wrap">
+    <img class="hero-logo" src="web/logo.png" alt="Bounty Skies: Merc Squadron logo">
+    <p class="tagline">Mercenary pilots. Pixel planes. Every hit counts.</p>
+    <ul class="chips">
+      <li>Android</li><li>Offline</li><li>No ads</li><li>Controller support</li>
+    </ul>
+    <div class="cta">
+      <a class="btn" href="presskit.zip" download>Download press kit (.zip)</a>
+      <a class="btn ghost" href="https://play.google.com/store/apps/details?id=com.greykestrel.bountyskies&amp;referrer=utm_source%3Dpresskit%26utm_medium%3Dweb%26utm_campaign%3Dbeta">Google Play</a>
+    </div>
+  </div>
+</header>
+
+<nav class="toc">
+  <div class="wrap">
+    <ul>
+      <li><a href="#facts">Fact sheet</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#videos">Videos</a></li>
+      <li><a href="#screenshots">Screenshots</a></li>
+      <li><a href="#art">Logo &amp; art</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <section id="facts">
+    <h2>Fact sheet</h2>
+    <div class="grid-2">
+      <div class="facts">
+        <dl>
+          <dt>Title</dt><dd>Bounty Skies: Merc Squadron</dd>
+          <dt>Developer</dt><dd>Grey Kestrel (solo developer)</dd>
+          <dt>Platform</dt><dd>Android (phones &amp; tablets)</dd>
+          <dt>Status</dt><dd>Open beta, free on Google Play</dd>
+          <dt>Release</dt><dd>TBA</dd>
+          <dt>Price</dt><dd>Free to start, full game via a one-time purchase. No ads.</dd>
+          <dt>Controls</dt><dd>Touch, full controller support</dd>
+          <dt>Online</dt><dd>Not required, fully offline</dd>
+          <dt>Languages</dt><dd>English, German, French, Italian, Spanish, Portuguese, Polish, Turkish</dd>
+          <dt>Engine</dt><dd>libGDX (Kotlin)</dd>
+        </dl>
+      </div>
+      <div>
+        <p class="lead">Bounty Skies: Merc Squadron is a top-down pixel-art air combat game with RPG elements, inspired by 90s Japanese console games.</p>
+        <p>You are a mercenary pilot in a fictional world of 1930s–40s-style aircraft. Take contracts to escort bombers, intercept raids, hunt convoys, fly recon and rescue downed crews. Missions are short and intense, and every one is a gamble: push your luck for a bigger payout, or turn back while your plane still holds together.</p>
+        <p>Damage is modelled per part and depends on where the shot lands. A hit can set the engine on fire, puncture the fuel tank, jam your guns or weaken the airframe, and the same rules apply to the enemy. Enemy pilots and ground vehicles make their own decisions: they dodge, scatter, retreat when hurt and sometimes attempt an emergency landing.</p>
+        <p>Between missions you spend your earnings on planes and equipment and recruit wingmen at the Tailwind bar. Each wingman has a callsign and personality, and they talk to you in the middle of a fight.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <h2>Key features</h2>
+    <div class="features">
+      <div class="feature"><h3>Per-part damage</h3><p>Engine, fuel tank, guns and airframe take damage depending on the angle of attack. Fires, ricochets and jammed guns change the fight.</p></div>
+      <div class="feature"><h3>Enemies that think</h3><p>Decision-based AI for planes and vehicles: they dodge, scatter to the roadside, retreat when damaged and try to land.</p></div>
+      <div class="feature"><h3>Mercenary career</h3><p>Eight campaigns with handcrafted story beats and enemy aces, plus procedurally generated missions and maps.</p></div>
+      <div class="feature"><h3>Risk vs reward</h3><p>Limited ammo and real losses: decide when to push for a bigger bounty and when to limp home for repairs.</p></div>
+      <div class="feature"><h3>Wingmen from the bar</h3><p>Recruit pilots with their own callsigns and personalities, and fly with them into combat.</p></div>
+      <div class="feature"><h3>Ground war</h3><p>Convoys, mobile AA, ambient traffic and random clashes on the ground below.</p></div>
+      <div class="feature"><h3>Plane classes &amp; traits</h3><p>Fighters, interceptors, gunships and more, each with a unique trait, weapon and equipment slots.</p></div>
+      <div class="feature"><h3>Fair by design</h3><p>Fully offline, no ads, full controller support, plays well on tablets.</p></div>
+    </div>
+  </section>
+
+  <section id="videos">
+    <h2>Videos</h2>
+    <div class="videos">
+      <div class="video">
+        <h3><a href="TRAILER_URL">Trailer</a></h3>
+        <p>Official gameplay trailer on YouTube.</p>
+      </div>
+      <div class="video">
+        <h3><a href="CHANNEL_URL">Gameplay clips</a></h3>
+        <p>Short single-take combat clips: escort duty, bomber intercepts, convoy strikes.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="screenshots">
+    <h2>Screenshots</h2>
+    <div class="shots">
+      <a href="images/screenshot_01.png"><img src="web/screenshot_01.jpg" alt="Coastal mission: wingman Widow calls out a target near an enemy harbour" loading="lazy"></a>
+      <a href="images/screenshot_02.png"><img src="web/screenshot_02.jpg" alt="Desert base raid with bombers, fires and anti-aircraft positions" loading="lazy"></a>
+      <a href="images/screenshot_03.png"><img src="web/screenshot_03.jpg" alt="Dogfight over farmland with ricochet and structure hit callouts" loading="lazy"></a>
+      <a href="images/screenshot_04.png"><img src="web/screenshot_04.jpg" alt="Hangar screen: the Striker gunship with its Long barrels trait" loading="lazy"></a>
+      <a href="images/screenshot_05.png"><img src="web/screenshot_05.jpg" alt="The Tailwind bar where you recruit wingmen" loading="lazy"></a>
+      <a href="images/screenshot_06.png"><img src="web/screenshot_06.jpg" alt="Desert dogfight: an enemy fuel tank is hit" loading="lazy"></a>
+    </div>
+    <p class="note">Phone (2400×1080). Click a screenshot for the full-resolution PNG.</p>
+    <div class="shots tablet" style="margin-top:20px">
+      <a href="images/tablet10_screenshot_01.png"><img src="web/tablet10_screenshot_01.jpg" alt="Bomber escort over the coast: an enemy fighter takes structure and controls hits" loading="lazy"></a>
+      <a href="images/tablet10_screenshot_02.png"><img src="web/tablet10_screenshot_02.jpg" alt="Escorted bombers reach the target while flak positions fire" loading="lazy"></a>
+      <a href="images/tablet10_screenshot_03.png"><img src="web/tablet10_screenshot_03.jpg" alt="Desert dogfight: clear the area, ten enemies left" loading="lazy"></a>
+      <a href="images/tablet10_screenshot_04.png"><img src="web/tablet10_screenshot_04.jpg" alt="Hangar screen: the Hornet with its Dogfighter trait" loading="lazy"></a>
+      <a href="images/tablet10_screenshot_05.png"><img src="web/tablet10_screenshot_05.jpg" alt="The Tailwind bar with recruited wingmen" loading="lazy"></a>
+      <a href="images/tablet10_screenshot_06.png"><img src="web/tablet10_screenshot_06.jpg" alt="An enemy fighter's fuel tank is hit and catches fire" loading="lazy"></a>
+    </div>
+    <p class="note">Tablet (2560×1600). 7-inch versions (1920×1200) are in the <a href="presskit_tablet.zip" download>tablet .zip</a>.</p>
+  </section>
+
+  <section id="art">
+    <h2>Logo &amp; art</h2>
+    <div class="art">
+      <figure class="wide">
+        <div class="img"><img src="web/featured.jpg" alt="Key art: a blue fighter over a coastline with a lighthouse, next to pilot Sparky" loading="lazy"></div>
+        <figcaption><span>Key art (1024×500)</span><a href="images/bounty_skies_featured_1024x500.png" download>PNG</a></figcaption>
+      </figure>
+      <figure>
+        <div class="img checker"><img src="web/logo.png" alt="Bounty Skies: Merc Squadron logo" loading="lazy"></div>
+        <figcaption><span>Logo, transparent</span><a href="images/bounty_skies_logo_transparent.png" download>PNG</a></figcaption>
+      </figure>
+      <figure>
+        <div class="img"><img src="web/icon.png" alt="Game icon: a yellow fighter at sunset" loading="lazy" style="width:160px"></div>
+        <figcaption><span>Icon (512×512)</span><a href="images/bounty_skies_icon_512.png" download>PNG</a></figcaption>
+      </figure>
+    </div>
+    <div class="download" style="margin-top:16px">
+      <p><strong>Press kit:</strong> fact sheet, phone screenshots, logo, icon and key art.<br><span class="note">Tablet screenshots (7" and 10") are in a separate archive.</span></p>
+      <div class="cta" style="margin:0">
+        <a class="btn" href="presskit.zip" download>Press kit .zip</a>
+        <a class="btn ghost" href="presskit_tablet.zip" download>Tablet .zip</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About the developer</h2>
+    <div class="about">
+      <p>Grey Kestrel is the pseudonym of a solo developer who builds Bounty Skies in his free time.</p>
+      <p>The game grew out of a love for 90s console games and for the look and feel of 1930s–40s aircraft. The goal is a mobile game that respects the player: a complete experience with no ads, no internet requirement and proper controller support.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="about">
+      <p>Press, creators and curators: <a href="mailto:CONTACT_EMAIL">CONTACT_EMAIL</a></p>
+      <p>Happy to answer questions, provide extra footage or set up an interview.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    © Grey Kestrel. Screenshots, logo and key art may be used freely for coverage of Bounty Skies: Merc Squadron. · <a href="../privacy">Privacy policy</a>
+  </div>
+</footer>
+
+</body>
+</html>
